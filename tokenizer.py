@@ -3,13 +3,13 @@
 from collections import Counter
 import os
 
-def get_words(s): 
+def get_tokens(s):
     pass
 
-def count_words(list_of_words): 
+def count_tokens(list_of_tokens):
     pass
 
-def words_by_frequency(list_of_words, n=None):
+def tokens_by_frequency(list_of_tokens, n=None):
     pass
 
 def tokenize(s):
@@ -18,12 +18,12 @@ def tokenize(s):
 def filter_nonwords(list_of_tokens):
     pass
 
-def main(): 
+def main():
     """ All of your testing code should go in here. This code
     is only run if your program is run as an executable. If it
     is imported into another file, then this code will not run."""
 
     pass
-            
+
 if __name__ == '__main__':
     main()

@@ -11,20 +11,20 @@ class TestTokenizer(unittest.TestCase):
     def testGetWords(self):
         """ Check that your get_words function works """
 
-        self.assertEqual(get_words(self.text), ['Processing', 'text', 'is', 'weird,', 'Weird', '--', 'weird!'])
-        self.assertEqual(get_words(self.text, do_lower=True), ['processing', 'text', 'is', 'weird,', 'weird', '--', 'weird!'])
+        self.assertEqual(get_tokens(self.text), ['Processing', 'text', 'is', 'weird,', 'Weird', '--', 'weird!'])
+        self.assertEqual(get_tokens(self.text, do_lower=True), ['processing', 'text', 'is', 'weird,', 'weird', '--', 'weird!'])
 
     def testCountWords(self):
         """ Check that your count_words function works."""
 
         expected = Counter({'a': 4, 'b': 2})
-        self.assertEqual(count_words(self.list_of_words), expected)
+        self.assertEqual(count_tokens(self.list_of_words), expected)
 
     def testWordsByFreq(self):
         """ Check that your words_by_frequency function works."""
 
-        self.assertEqual(words_by_frequency(self.list_of_words), [('a', 4), ('b', 2)])
-        self.assertEqual(words_by_frequency(self.list_of_words, n=1), [('a', 4)])
+        self.assertEqual(tokens_by_frequency(self.list_of_words), [('a', 4), ('b', 2)])
+        self.assertEqual(tokens_by_frequency(self.list_of_words, n=1), [('a', 4)])
 
     def testTokenize(self):
         """ Check that your tokenize function works."""
@@ -34,7 +34,7 @@ class TestTokenizer(unittest.TestCase):
 
     def testFilterNonwords(self):
         """ Check that your filter_nonwords function works."""
-        
+
         self.assertEqual(filter_nonwords(self.list_of_words), self.list_of_words)
         self.assertEqual(filter_nonwords(self.list_of_some_nonwords), ['a'])
 
